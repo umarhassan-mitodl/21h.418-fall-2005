@@ -21,7 +21,7 @@ Gitelman, Lisa. *Scripts, Grooves, and Writing Machines: Representing Technology
 
 Long, Elizabeth. *Book Clubs: Women and the Uses of Reading in Everyday Life*. Chicago, IL: Chicago University Press, 2003. ISBN: 9780226492612.
 
-[![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/9780262025591) Boczkowski, Pablo. [*Digitizing the News: Innovation in Online Newspapers*](https://mitpress.mit.edu/9780262025591). Cambridge, MA: The MIT Press, 2004. ISBN: 9780262025591.
+{{% resource_link "a011d3c6-eed7-4880-9e0d-e3f690c0c952" "![Buy at MIT Press](/images/mp_logo.gif)" %}} Boczkowski, Pablo. {{% resource_link "a011d3c6-eed7-4880-9e0d-e3f690c0c952" "*Digitizing the News: Innovation in Online Newspapers*" %}}. Cambridge, MA: The MIT Press, 2004. ISBN: 9780262025591.
 
 ## Recommended Texts
 
@@ -41,9 +41,9 @@ READINGS
 Introduction: The Perpetually Imminent Demise of the Book
 {{< tdclose >}}{{< tdopen >}}
 
-[![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/9780262631761) Murphy, Priscilla Coit. "[Books Are Dead, Long Live Books](http://web.mit.edu/transition/subs/murphy.html)." Cambridge, MA: MIT Communications Forum, 1999.
+{{% resource_link "5a9a30fc-2605-4923-a99a-5bdf30770412" "![Buy at MIT Press](/images/mp_logo.gif)" %}} Murphy, Priscilla Coit. "{{% resource_link "592feec1-3e6f-4b70-a16a-ac5db5fa738f" "Books Are Dead, Long Live Books" %}}." Cambridge, MA: MIT Communications Forum, 1999.
 
-Mitchell, William. "Homer to Home Page: Designing Digital Books." [*City of Bits: Space, Place, and the Infobahn*](https://mitpress.mit.edu/9780262631761). Cambridge, MA: The MIT Press, February 1996. ISBN: 9780262631761.
+Mitchell, William. "Homer to Home Page: Designing Digital Books." {{% resource_link "5a9a30fc-2605-4923-a99a-5bdf30770412" "*City of Bits: Space, Place, and the Infobahn*" %}}. Cambridge, MA: The MIT Press, February 1996. ISBN: 9780262631761.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 2
@@ -55,7 +55,7 @@ Ong, Walter. *Orality and Literacy: The Technologizing of the Word*. New York, N
 
 *Optional*
 
-McLuhan, Marshall. [*Understanding Media: The Extensions of Man*](https://mitpress.mit.edu/books/understanding-media). Cambridge, MA: MIT Press, 1994, pp. 3-73. ISBN: 9780262631594.
+McLuhan, Marshall. {{% resource_link "23cc5b92-195a-4ccd-91e3-a1f28068fe85" "*Understanding Media: The Extensions of Man*" %}}. Cambridge, MA: MIT Press, 1994, pp. 3-73. ISBN: 9780262631594.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 3
@@ -73,11 +73,11 @@ Tan, Philip. "[Little Leadings](/ans7870/21h/21h.418/philip/index.html)." 1998 (
 
 Video: "The Renaissance Book." (To be shown in class).
 
-[The Society for the History of Authorship, Reading, and Printing](http://www.sharpweb.org/)
+{{% resource_link "bb26eb5c-ac77-4dfb-93fa-3b2c5d5c6bbc" "The Society for the History of Authorship, Reading, and Printing" %}}
 
-[The Lindisfarne Gospels](http://www.bl.uk/onlinegallery/features/lindisfarne/home.html) (Digital reproduction of a famous medieval manuscript.)
+{{% resource_link "842c606b-bc0f-49d3-a80a-b35a2197c051" "The Lindisfarne Gospels" %}} (Digital reproduction of a famous medieval manuscript.)
 
-[Oxford Medieval Manuscript Collection](http://www.bodley.ox.ac.uk/dept/scwmss/wmss/medieval/browse.htm#11th) (Online manuscript collection of the Bodleian Library, Oxford, UK.)
+{{% resource_link "8d011b27-3514-459d-a198-050f281bd50e" "Oxford Medieval Manuscript Collection" %}} (Online manuscript collection of the Bodleian Library, Oxford, UK.)
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 4
@@ -89,7 +89,7 @@ Spufford, Margaret. *Small Books and Pleasant Histories: Popular Fiction and Its
 
 Thompson, Roger, ed. *Samuel Pepys' Penny Merriments*. New York, NY: Columbia University Press, 1977, pp. 102-113 and 247-263. ISBN: 9780231042802.
 
-Read a seventeenth-century chapbook at [Harvard's Houghton Library](https://library.harvard.edu/libraries/houghton) or a work in the [Early English Books Online (EEBO)](http://eebo.chadwyck.com/home) database. Details to be provided in class.
+Read a seventeenth-century chapbook at {{% resource_link "0b2d39fa-a1fd-42a7-be15-61f3ff69908b" "Harvard's Houghton Library" %}} or a work in the {{% resource_link "b9c2c84a-952a-4ef1-b6a1-e140dd850951" "Early English Books Online (EEBO)" %}} database. Details to be provided in class.
 
 Hausman, Nicholas. {{% resource_link 9f0a8a9e-1327-8983-9f90-71c8b348b9a8 "Chapbook Analysis" %}}. (Student analysis of Guy of Warwick)
 
@@ -109,9 +109,9 @@ Johns, Adrian. "How to Acknowledge a Revolution." *American Historical Review* 1
 
 Eisenstein, Elizabeth. "Reply." *American Historical Review* 107 (February 2002): 126-128.
 
-[Printing: Renaissance and Reformation](http://www.sc.edu/library/spcoll/sccoll/renprint/renprint.html) (Examples of late manuscript and early print culture.)
+{{% resource_link "4eed139d-f7c0-4740-830d-9c021dfdf07e" "Printing: Renaissance and Reformation" %}} (Examples of late manuscript and early print culture.)
 
-[Burndy Library](http://web.mit.edu/dibner/) (MIT)
+{{% resource_link "c3215c85-308a-487b-887e-9e0e3216dd29" "Burndy Library" %}} (MIT)
 
 *Optional*
 
@@ -125,9 +125,9 @@ Critiquing Early Printing Assignments
 
 In-class exercises.
 
-[Early English Books Online](http://eebo.chadwyck.com/home) (EEBO)
+{{% resource_link "b9c2c84a-952a-4ef1-b6a1-e140dd850951" "Early English Books Online" %}} (EEBO)
 
-[Houghton Library](http://hcl.harvard.edu/libraries/#houghton) (Harvard)
+{{% resource_link "162e6fd3-c55e-492f-adac-a16d9201eca6" "Houghton Library" %}} (Harvard)
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 7
@@ -137,7 +137,7 @@ Typesetting
 
 A Visit to the Bow and Arrow Press at Adams House, Harvard University.
 
-Read about the press in [The Harvard Gazette](https://news.harvard.edu/gazette/story/2010/09/bow-and-arrow-press-party-in-the-press/) (2002) and [The Harvard Crimson](http://www.thecrimson.com/) (2006)
+Read about the press in {{% resource_link "b77a6f37-563d-4a92-b925-c4831a8f261d" "The Harvard Gazette" %}} (2002) and {{% resource_link "1b841b0d-8e3b-4dd2-9523-f09fdf4082e6" "The Harvard Crimson" %}} (2006)
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 8
@@ -149,7 +149,7 @@ Urton, Gary. *Signs of the Inka Khipu: Binary Coding in the Andean Knotted-Strin
 
 Conklin, William J. "A Khipu Information String Theory." In *Narrative Threads: Accounting and Recounting in Andean Khipu*. Edited by Jeffrey Quilter and Gary Urton. Austin, TX: University of Texas Press, 2002, pp. 53-86.
 
-[The Khipu Database Project](https://grantome.com/grant/NSF/BCS-0408324)
+{{% resource_link "eca72f6f-1524-41b3-b490-242e1ecf0940" "The Khipu Database Project" %}}
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 9
@@ -171,9 +171,9 @@ Reading Communities Today
 
 Long, Elizabeth. *Book Clubs: Women and the Uses of Reading in Everyday Life*. Chicago, IL: Chicago University Press, 2003. ISBN: 9780226492612.
 
-[Houston Book Club](http://www.houstonbookclub.com/hbc_links.htm)
+{{% resource_link "3407fc09-5b8e-4352-9660-e7939de44a8d" "Houston Book Club" %}}
 
-[Oprah's Book Club](http://www.oprah.com/app/books.html)
+{{% resource_link "6eb8245a-e4aa-4db4-ac62-e3a11db64c2f" "Oprah's Book Club" %}}
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 12
@@ -181,11 +181,11 @@ Long, Elizabeth. *Book Clubs: Women and the Uses of Reading in Everyday Life*. C
 Reading Online
 {{< tdclose >}}{{< tdopen >}}
 
-[![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/9780262025591) Boczkowski, Pablo. [*Digitizing the News: Innovation in Online Newspapers*](https://mitpress.mit.edu/9780262025591). Cambridge, MA: MIT Press, 2004. ISBN: 9780262025591.
+{{% resource_link "a011d3c6-eed7-4880-9e0d-e3f690c0c952" "![Buy at MIT Press](/images/mp_logo.gif)" %}} Boczkowski, Pablo. {{% resource_link "a011d3c6-eed7-4880-9e0d-e3f690c0c952" "*Digitizing the News: Innovation in Online Newspapers*" %}}. Cambridge, MA: MIT Press, 2004. ISBN: 9780262025591.
 
-[New York Times Technology Section online](http://www.nytimes.com/pages/technology/index.html)
+{{% resource_link "c890e264-f339-4457-aec6-8c453d9f166b" "New York Times Technology Section online" %}}
 
-The Houston Chronicle "[Virtual Voyager](http://vv8.jetc.org/)."
+The Houston Chronicle "{{% resource_link "7762947c-ff72-4621-be27-4d6026b686a6" "Virtual Voyager" %}}."
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 13
