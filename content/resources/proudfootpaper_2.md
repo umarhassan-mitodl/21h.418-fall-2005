@@ -5,8 +5,6 @@ description: This resource contains the student paper by David Proudfoot in whic
 file: /courses/21h-418-from-print-to-digital-technologies-of-the-word-1450-present-fall-2005/b0ee9382f80137b937b53cd2b3de8acf_proudfootpaper_2.pdf
 file_size: 23338
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

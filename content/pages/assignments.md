@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides the homework assignments and the paper topics for
   the course along with their grading criteria.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection

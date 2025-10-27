@@ -5,8 +5,6 @@ description: This resource provides three problems related to the topic of engli
 file: /courses/21h-418-from-print-to-digital-technologies-of-the-word-1450-present-fall-2005/9b104a161c2d2781bca6dbcd42a7c2e8_hw3.pdf
 file_size: 13821
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

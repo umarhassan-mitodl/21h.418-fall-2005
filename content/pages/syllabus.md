@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides information about the subject requirements, grading
   criteria, the course schedule and also contains a statement on cheating and plagiarism.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -86,8 +84,8 @@ Statement on Cheating and Plagiarism
 
 The Web now hosts many sites which offer college-level papers of varying quality on a variety of topics. I am well acquainted with these sites, and with others that offer detection services to professors. **Buying a paper and submitting it as your own work is cheating. Copying sections from someone else's print or online work into your own without an acknowledgement is plagiarism.** MIT has strict policies against both activities that I will fully enforce. For the appropriate MIT definitions and policies, visit the following Web sites. If you are uncertain about what constitutes cheating or plagiarism, please contact me before submitting the work in question.
 
-*   [MIT Online Writing Communication Center](http://web.mit.edu/writing)
-*   [Avoiding Plagiarism](http://web.mit.edu/writing/Citation/plagiarism.html)
+*   {{% resource_link "c8f8c095-1836-4436-a6dd-fbcbf67b0b72" "MIT Online Writing Communication Center" %}}
+*   {{% resource_link "0208555f-97b6-4181-b7b7-a9f764f1953a" "Avoiding Plagiarism" %}}
 
 Calendar
 --------

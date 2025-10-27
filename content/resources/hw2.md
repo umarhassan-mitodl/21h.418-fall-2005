@@ -5,8 +5,6 @@ description: This resource provides four questions related to the topic of print
 file: /courses/21h-418-from-print-to-digital-technologies-of-the-word-1450-present-fall-2005/43df82c357bd1ab9be47c4bf957d2abe_hw2.pdf
 file_size: 14545
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -4,8 +4,6 @@ description: This resource contains three questions related to orality and liter
 file: /courses/21h-418-from-print-to-digital-technologies-of-the-word-1450-present-fall-2005/108f7d027cd0f07e410bf1891d9b409e_hw1.pdf
 file_size: 13521
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
